@@ -6,7 +6,7 @@ ChatApp allows users to communicate instantly through WebSocket connections, joi
 
 ## Live Demo
 
-🌐 **Production:** [View Live Application](YOUR_PRODUCTION_URL)
+🌐 **Production:** [View Live Application](https://chat-application-five-tan.vercel.app/)
 
 ## Features
 
